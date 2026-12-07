@@ -70,6 +70,8 @@ button { font: inherit; }
 
 .dashboard { width: min(1200px, calc(100% - 64px)); margin: 0 auto; padding: 42px 0 28px; }
 .page-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; margin-bottom: 30px; }
+.heading-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .eyebrow { margin: 0 0 11px; color: #91a09a; font-size: 10px; font-weight: 700; letter-spacing: 1.15px; }
 .eyebrow span { padding: 0 5px; color: #53625d; }
 h1, h2, h3, p { margin-top: 0; }
@@ -182,7 +184,8 @@ h1 { margin-bottom: 7px; color: var(--white); font: 700 31px 'Manrope', sans-ser
   .dashboard { width: calc(100% - 36px); padding-top: 30px; }
   .page-heading { align-items: flex-start; flex-direction: column; margin-bottom: 22px; }
   h1 { font-size: 27px; }
-  .page-heading .button { align-self: stretch; }
+  .heading-actions { width: 100%; }
+  .page-heading .button { align-self: stretch; flex: 1 1 auto; }
   .demo-toolbar { flex-wrap: wrap; gap: 8px; }
   .demo-hint { display: none; }
   .metrics-grid { gap: 9px; }
